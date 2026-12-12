@@ -22,7 +22,7 @@
             disabled: 是否禁用
             platform: 平台名
             channelId: 频道 ID
-            simulateOriginal: 模拟原始作者 (仅在 discord 平台生效)
+            simulateOriginal: 模拟原始作者 (适用于 Discord 和支持虚拟用户的 Matrix 适配器)
             hidePrefix: 是否隐藏发送的前缀
           - name: 来源代称 (可随意填写)
             selfId: 自身 ID
@@ -31,7 +31,7 @@
             disabled: 是否禁用 (仅在「目标」生效)
             platform: 平台名
             channelId: 频道 ID
-            simulateOriginal: 模拟原始作者 (仅在 discord 平台生效, 仅在「目标」生效)
+            simulateOriginal: 模拟原始作者 (适用于 Discord 和支持虚拟用户的 Matrix 适配器, 仅在「目标」生效)
             onlyQuote: 是否仅转发引用机器人自身的消息
             hidePrefix: 是否隐藏发送的前缀
 - $description: 转发规则设置
